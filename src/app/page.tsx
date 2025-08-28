@@ -187,7 +187,7 @@ export default function Home() {
                       name="tone"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel className="text-green-400">Summary Tone</FormLabel>
+                          <FormLabel className="text-accent font-headline text-xl">Summary Tone</FormLabel>
                           <Select onValueChange={field.onChange} defaultValue={field.value}>
                             <FormControl>
                               <SelectTrigger>
