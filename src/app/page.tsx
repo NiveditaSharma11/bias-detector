@@ -110,7 +110,7 @@ export default function Home() {
           <div className="flex items-center gap-3">
             <Logo />
             <h1 className="text-2xl md:text-3xl font-bold text-accent tracking-wider font-headline">
-              Insight Lens
+              NEWS SUMMARIZER AND BIAS DETECTOR
             </h1>
           </div>
           <Dialog>
@@ -187,7 +187,7 @@ export default function Home() {
                       name="tone"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>Summary Tone</FormLabel>
+                          <FormLabel className="text-green-400">Summary Tone</FormLabel>
                           <Select onValueChange={field.onChange} defaultValue={field.value}>
                             <FormControl>
                               <SelectTrigger>

@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'Insight Lens',
+  title: 'NEWS SUMMARIZER AND BIAS DETECTOR',
   description: 'AI-powered news summarizer and bias detector',
 };
 
