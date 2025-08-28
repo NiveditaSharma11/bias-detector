@@ -50,7 +50,7 @@ export default function Home() {
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [results, setResults] = useState<AnalysisResult & { input: string } | null>(null);
-  const [history, setHistory] = useLocalStorage<HistoryItem[]>("insight-lens-history", []);
+  const [history, setHistory] = useLocalStorage<HistoryItem[]>("news-summarizer-history", []);
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
@@ -122,11 +122,11 @@ export default function Home() {
             </DialogTrigger>
             <DialogContent>
               <DialogHeader>
-                <DialogTitle>About Insight Lens</DialogTitle>
+                <DialogTitle>About NEWS SUMMARIZER AND BIAS DETECTOR</DialogTitle>
               </DialogHeader>
               <div className="space-y-4 text-muted-foreground">
                 <p>
-                  Insight Lens is an AI-powered tool designed to help you critically analyze news articles and other texts.
+                  This tool is an AI-powered application designed to help you critically analyze news articles and other texts.
                 </p>
                 <p>
                   It provides a concise summary in various tones and detects potential bias, offering a confidence score to help you gauge the sentiment.
@@ -244,7 +244,7 @@ export default function Home() {
 
         <footer className="mt-12 text-center text-muted-foreground text-sm">
           <Separator className="my-6" />
-          <p>&copy; {new Date().getFullYear()} Insight Lens. Built with Next.js and Genkit.</p>
+          <p>&copy; {new Date().getFullYear()} NEWS SUMMARIZER AND BIAS DETECTOR. Built with Next.js and Genkit.</p>
         </footer>
       </div>
     </div>
