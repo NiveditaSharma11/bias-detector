@@ -109,7 +109,7 @@ export default function Home() {
         <header className="flex justify-between items-center mb-8">
           <div className="flex items-center gap-3">
             <Logo />
-            <h1 className="text-2xl md:text-3xl font-bold text-accent tracking-wider font-headline">
+            <h1 className="text-2xl md:text-3xl font-bold text-accent tracking-wider font-headline [text-shadow:0_0_8px_hsl(var(--accent))]">
               NEWS SUMMARIZER AND BIAS DETECTOR
             </h1>
           </div>
